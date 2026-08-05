@@ -1,27 +1,100 @@
-# 💫 About Me:
-Love Computer, Coding & Python. 🐍
+<h1 align="center">Hi 👋, I'm Ali Ghorbani</h1>
+<h3 align="center">
+Python Developer • Clean Code Enthusiast • Future Data Scientist
+</h3>
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/gh2000.dev) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gh2000.dev@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=gh2000dev&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=gh2000dev&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=gh2000dev&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=gh2000dev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=gh2000dev&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3500&pause=1000&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Learning+Data+Science;Clean+Code+Lover;Always+Learning+Something+New" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=gh2000dev&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+- 🐍 Passionate about **Python**
+- 📊 Currently learning **Data Analysis & Data Science**
+- 🌱 Improving my skills in **NumPy, Pandas, Matplotlib & Seaborn**
+- 🧹 Interested in **Clean Code** and writing maintainable software
+- 🐧 Using **Linux (Ubuntu / WSL)** for development
+- 🔧 Managing projects with **Git & GitHub**
+- 🚀 Always building small projects to improve my programming skills
+
+---
+
+## 🌐 Connect with Me
+
+<p align="left">
+<a href="mailto:gh2000.dev@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<a href="https://instagram.com/gh2000.dev">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,numpy,pandas,matplotlib,seaborn,git,github,linux,vscode" />
+
+</p>
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gh2000dev&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gh2000dev&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=gh2000dev&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=gh2000dev&theme=tokyonight&no-frame=true&margin-w=10"/>
+
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- Python Advanced
+- Object-Oriented Programming
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Git & GitHub
+- Linux (Ubuntu / WSL)
+
+---
+
+## ✨ Favorite Quote
+
+> *"Code is read far more often than it is written."*  
+> — Guido van Rossum
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=gh2000dev&label=Profile+Views&color=0e75b6&style=flat"/>
+
+</p>
